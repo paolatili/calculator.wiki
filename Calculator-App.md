@@ -52,16 +52,16 @@ And one HTML file: calculator.html: Contains the calculator layout, including bu
 
 This section outlines key JavaScript functions used in the calculator app, that are called after a character or operation is clicked:
 
-* inputCharacter(character): It’s the main function that handles characters clicked on the calculator’s keyboard. It has three main functions: to check if the character is number, operator or bracket, check if this character is allowed (for example the insertion of multiple operators isn’t allowed) and to insert it to the screen.
-* calcResult(): This function is triggered when “=” is clicked. It evaluates the value of the expression inserted using eval() function after the string is restructured and checked if ready to be evaluated. (It handles error cases like clicking equal after an operator or when brackets aren’t balanced).
-* eraseAll(): Is triggered when “AC” button is clicked and erases all data from screen, setting dhe result and the displayed text to 0.
-* eraseLastCharacter(): Is triggered when “C” is clicked and erases the last character inputed. It’s function is to revert the operation - It handles cases of erasing after clicking “=” which send the focus back to the expression.
-* calculateTrigExpression(expression): Is triggered when sin,cos or tan is clicked and holds the logic to perform the trigonometric calculation on the last inserted number only. So, calculation of trigonometric value of an expression is not supported. Also it doesn’t work after clicking equal.
-* advancedOperations(‘operation’, ‘type’): Is triggered when log10 or square root is clicked and contains the logic to only allow this operation on positive numbers. It performs the calculations on the last inserted numbers only.
-* calculateSquarePower(): Calculates the power of the last inserted number.
-* calculatePercentage(): Calculates the percentage of the last inserted number.
-* calculateInDegree(): Triggered when RAD | DEG button is clicked and is used to change the unit of calculation.
-* changeTheme(): Is triggered when the button on the top-left is clicked to change the theme from dark mode to light mode and vice-versa. This function firstly check if there’s any previous preference on themes (saved on localhost) and if not then by defalut it shows light mode. If the button is clicked, the mode is switched.
+* **inputCharacter(character):** It’s the main function that handles characters clicked on the calculator’s keyboard. It has three main functions: to check if the character is number, operator or bracket, check if this character is allowed (for example the insertion of multiple operators isn’t allowed) and to insert it to the screen.
+* **calcResult():** This function is triggered when “=” is clicked. It evaluates the value of the expression inserted using eval() function after the string is restructured and checked if ready to be evaluated. (It handles error cases like clicking equal after an operator or when brackets aren’t balanced).
+* **eraseAll():** Is triggered when “AC” button is clicked and erases all data from screen, setting dhe result and the displayed text to 0.
+* **eraseLastCharacter():** Is triggered when “C” is clicked and erases the last character inputed. It’s function is to revert the operation - It handles cases of erasing after clicking “=” which send the focus back to the expression.
+* **calculateTrigExpression(expression):** Is triggered when sin,cos or tan is clicked and holds the logic to perform the trigonometric calculation on the last inserted number only. So, calculation of trigonometric value of an expression is not supported. Also it doesn’t work after clicking equal.
+* **advancedOperations(‘operation’, ‘type’):** Is triggered when log10 or square root is clicked and contains the logic to only allow this operation on positive numbers. It performs the calculations on the last inserted numbers only.
+* **calculateSquarePower():** Calculates the power of the last inserted number.
+* **calculatePercentage()**: Calculates the percentage of the last inserted number.
+* **calculateInDegree():** Triggered when RAD | DEG button is clicked and is used to change the unit of calculation.
+* **changeTheme()**: Is triggered when the button on the top-left is clicked to change the theme from dark mode to light mode and vice-versa. This function firstly check if there’s any previous preference on themes (saved on localhost) and if not then by defalut it shows light mode. If the button is clicked, the mode is switched.
 
  Note: Inline comments in calculator.js provide further explanation within each function.
 
