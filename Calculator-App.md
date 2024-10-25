@@ -3,6 +3,7 @@
 * Title: Calculator
 * Description: A web-based calculator app developed with JavaScript ECMAScript 6, HTML, and CSS that performs a couple of arithmetic and trigonometric operations.
 * Purpose: This app allows users to perform calculations like addition, subtraction, multiplication, division, square root, trigonometric calculations etc, in a straightforward and user-friendly interface.
+* Live preview: You can have a live preview of this project in: https://paolatili.github.io/calculator
 
 ## 2.	Technologies Used
 
