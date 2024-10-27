@@ -70,11 +70,13 @@ This section outlines key JavaScript functions used in the calculator app, that 
 
 * Does not support calculations of advanced operations after clicking “=”.
 * Limited precision for long decimal calculations.
+* Does not support calculations on negative numbers -> every advanced operation is performed on the last inputed value: So if - and then 9 is inputed, and then x^2 is pressed, the result will be - 81 -> operation only on the last inputed value.
 
 
 ## 8.	Further improvements
 
 * Implement memory functions (M+, M-, MR).
-* Implement Xa , logx and other advanced calculations.
+* Implement sign changing of numbers.
+* Implement X^a , logx and other advanced calculations.
 * Improve calculation of advanced operations to allow them operate in a full expression rather than just the last inserted number.
 * Add a history feature for tracking previous calculations.
